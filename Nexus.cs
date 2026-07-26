@@ -11,9 +11,12 @@ namespace InputInterface
         public void initialize()
         {
             Helper.Print("Initialized Module");
+            var config = InputInterfaceConfig.LoadOrCreateDefault();
 
             mioConsole = new ConsoleIo();
             Dedicator.commandWindow.addIOHandler(mioConsole);
+
+            
 
             Helper.Print("IO Handler Installed");
         }
